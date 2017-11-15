@@ -1,0 +1,96 @@
+https://algs4.cs.princeton.edu/home/
+
+http://www.bogotobogo.com/python/python_fncs_map_filter_reduce.php
+
+
+https://www.codeproject.com/Tips/1175562/Check-for-Balanced-Parenthesis-in-a-String
+
+
+http://www.geeksforgeeks.org/check-for-balanced-parentheses-in-an-expression/
+
+https://www.hackerearth.com/practice/python/functional-programming/functional-programming-1/tutorial/
+
+
+https://jeffknupp.com/blog/2017/03/27/improve-your-python-python-classes-and-object-oriented-programming/
+https://jeffknupp.com/blog/2013/04/07/improve-your-python-yield-and-generators-explained/
+
+https://maryrosecook.com/blog/post/a-practical-introduction-to-functional-programming
+http://monik.in/a-noobs-guide-to-implementing-rnn-lstm-using-tensorflow/
+
+http://pythoncentral.io/python-generators-and-yield-keyword/
+https://pythontips.com/2013/09/29/the-python-yield-keyword-explained/
+
+http://www.ritchieng.com/pandas-apply/
+http://www.ritchieng.com/python-classes/
+http://www.ritchieng.com/python/lambda-reduce-map-filter/
+
+
+https://www.testingexcellence.com/types-of-software-testing-complete-list/
+
+
+
+
+
+
+
+
+
+generative (Gaussian Mixture Models) and discriminative (RF) classification and regression 
+time series modeling
+
+linear and non-linear dimensionality reduction
+https://www.researchgate.net/publication/283558399_A_REVIEW_ON_LINEAR_AND_NON-LINEAR_DIMENSIONALITY_REDUCTION_TECHNIQUES
+https://www.cs.toronto.edu/~hinton/csc2535/notes/lec11new.pdf
+http://vision.cse.psu.edu/seminars/talks/PRML/David_NDR_lecture.pdf
+https://www.cs.utah.edu/~piyush/teaching/25-10-slides.pdf
+https://en.wikipedia.org/wiki/Nonlinear_dimensionality_reduction
+http://people.csail.mit.edu/gering/areaexam/gering-areaexam02.pdf
+https://lvdmaaten.github.io/publications/papers/TR_Dimensionality_Reduction_Review_2009.pdf
+--- https://www.cs.toronto.edu/~hinton/csc2535/notes/lec10new.pdf (lecture 10 about rnn)
+
+
+sensor data - gyroscope, accelerometer streams; GPS fixes
+ML peculiarities
+LSTM, CNN, geo-spatial and spatio-temporal learning
+sensor data modeling 
+low events concepts (type of transports, home/work location)
+
+signal processing: pre-processing, band-pass filtering, downsampling with anti-aliasing, fourier/Cepstrum analysis 
+https://en.wikipedia.org/wiki/Signal_processing
+https://en.wikipedia.org/wiki/Band-pass_filter
+https://en.wikipedia.org/wiki/Decimation_(signal_processing)
+https://en.wikipedia.org/wiki/Fourier_analysis
+https://en.wikipedia.org/wiki/Cepstrum
+
+
+signal temporal modeling: HMMs, dynamic bayesian networks, kalman and particle filtering
+filter design
+
+manifold learning
+https://prateekvjoshi.com/2014/06/21/what-is-manifold-learning/
+https://www.cs.cmu.edu/~bapoczos/Classes/ML10715_2015Fall/manifold.html
+http://axon.cs.byu.edu/Dan/678/miscellaneous/Manifold.example.pdf
+https://jakevdp.github.io/PythonDataScienceHandbook/05.10-manifold-learning.html
+
+
+sensor data modeling from mobile devices or wearables
+representation learning
+
+NLP: word2vec, doc2vec, POS tagging
+https://en.wikipedia.org/wiki/Word2vec, https://en.wikipedia.org/wiki/Part-of-speech_tagging
+https://rare-technologies.com/word2vec-tutorial/
+http://mccormickml.com/2016/04/19/word2vec-tutorial-the-skip-gram-model/
+https://rare-technologies.com/doc2vec-tutorial/
+http://linanqiu.github.io/2015/10/07/word2vec-sentiment/
+http://nlpforhackers.io/training-pos-tagger/
+http://verbs.colorado.edu/~xuen/teaching/ling5200/ppts/pos-tagging1.pdf
+(?) https://medium.com/@mishra.thedeepak/doc2vec-in-a-simple-way-fa80bfe81104 
+(?) https://medium.com/@klintcho/doc2vec-tutorial-using-gensim-ab3ac03d3a1
+(?) https://ireneli.eu/2016/07/27/nlp-05-from-word2vec-to-doc2vec-a-simple-example-with-gensim/
+(Extra) https://en.wikipedia.org/wiki/Word_embedding
+(Extra) https://www.analyticsvidhya.com/blog/2017/06/word-embeddings-count-word2veec/
+(Extra) http://textminingonline.com/dive-into-nltk-part-iii-part-of-speech-tagging-and-pos-tagger
+(Extra) https://explosion.ai/blog/part-of-speech-pos-tagger-in-python
+
+graph and/or sequence modeling and mining, node2vec, random walks
+
