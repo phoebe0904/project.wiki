@@ -1,3 +1,18 @@
+https://algs4.cs.princeton.edu/12oop/
+https://adeshpande3.github.io/adeshpande3.github.io/A-Beginner's-Guide-To-Understanding-Convolutional-Neural-Networks/
+https://www.kdnuggets.com/2017/06/deep-learning-papers-reading-roadmap.html
+https://www.kdnuggets.com/2017/04/top-20-papers-machine-learning.html
+https://www.kdnuggets.com/2016/09/9-key-deep-learning-papers-explained.html/2
+https://arxiv.org/pdf/1311.2901v3.pdf
+https://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Szegedy_Going_Deeper_With_2015_CVPR_paper.pdf
+http://www.cs.toronto.edu/~hinton/absps/NatureDeepReview.pdf
+http://www.cs.toronto.edu/~hinton/absps/JMLRdropout.pdf
+http://www.cs.toronto.edu/~hinton/absps/ruhijournal.pdf
+http://www.cs.toronto.edu/~hinton/absps/RNN13.pdf
+
+
+
+
 https://algs4.cs.princeton.edu/home/
 
 http://www.bogotobogo.com/python/python_fncs_map_filter_reduce.php
