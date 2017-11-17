@@ -1,3 +1,35 @@
+
+http://python-textbok.readthedocs.io/en/1.0/Sorting_and_Searching_Algorithms.html (GOOD!!!)
+http://python-textbok.readthedocs.io/en/1.0/Introduction_to_GUI_Programming.html
+https://www.codeproject.com/Articles/22769/Introduction-to-Object-Oriented-Programming-Concep#MVC
+https://realpython.com/blog/python/the-model-view-controller-mvc-paradigm-summarized-with-legos/
+http://www.bogotobogo.com/DesignPatterns/mvc_model_view_controller_pattern.php
+https://www.edureka.co/blog/object-oriented-programming/
+1.Inheritance   2.Encapsulation   3.Abstraction   4.Polymorphism
+Method/Operator Overloading, Method Overriding
+https://developer.mozilla.org/en-US/docs/Learn/Drafts/Python/Quickly_Learn_Object_Oriented_Programming
+http://www.voidspace.org.uk/python/articles/OOP.shtml
+http://anandology.com/python-practice-book/object_oriented_programming.html (not accessable)
+https://jeffknupp.com/blog/2014/06/18/improve-your-python-python-classes-and-object-oriented-programming/
+https://python.swaroopch.com/oop.html
+http://www.geeksforgeeks.org/basic-concepts-of-object-oriented-programming-using-c/
+http://www.geeksforgeeks.org/object-oriented-programming-in-python-set-1-class-and-its-members/
+http://www.geeksforgeeks.org/object-oriented-programming-in-python-set-2-data-hiding-and-object-printing/
+http://www.geeksforgeeks.org/oop-in-python-set-3-inheritance-examples-of-object-issubclass-and-super/
+http://practice.geeksforgeeks.org/
+https://tekmarathon.com/2012/10/05/best-searching-algorithm-2/
+https://pythonprogramming.net/object-oriented-programming-crash-course-tkinter/
+http://www.dreamincode.net/forums/topic/203231-tkinter-needless-object-oriented-programming/
+http://zetcode.com/gui/tkinter/introduction/
+https://pythonspot.com/en/polymorphism/   -->   1.Inheritance   2.Encapsulation   3.Abstraction   4.Polymorphism
+http://thepythonguru.com/python-inheritance-and-polymorphism/
+http://blog.thedigitalcatonline.com/blog/2014/08/20/python-3-oop-part-1-objects-and-types/
+http://blog.thedigitalcatonline.com/blog/2015/05/13/python-oop-tdd-example-part1/
+http://blog.thedigitalcatonline.com/blog/2014/08/21/python-3-oop-part-4-polymorphism/
+
+
+
+
 https://algs4.cs.princeton.edu/12oop/
 https://adeshpande3.github.io/adeshpande3.github.io/A-Beginner's-Guide-To-Understanding-Convolutional-Neural-Networks/
 https://www.kdnuggets.com/2017/06/deep-learning-papers-reading-roadmap.html
