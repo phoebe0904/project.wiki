@@ -1,4 +1,29 @@
 
+import pandas as pd
+df = pd.DataFrame(columns=["DTZ","duration(ms)"], 
+data = [["201711230123-0300",100000],["201711232334-0300",200000]])
+df['a'] = pd.to_datetime(df['DTZ']) 
+
+from datetime import timedelta
+df['duration(s)'] = df['duration(ms)']/1000
+df['end_time'] = df['a'] + df['duration(s)'].apply(lambda x: timedelta(seconds=x)) 
+
+print df
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 http://python-textbok.readthedocs.io/en/1.0/Sorting_and_Searching_Algorithms.html (GOOD!!!)
 http://python-textbok.readthedocs.io/en/1.0/Introduction_to_GUI_Programming.html
 https://www.codeproject.com/Articles/22769/Introduction-to-Object-Oriented-Programming-Concep#MVC
