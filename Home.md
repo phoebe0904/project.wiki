@@ -1,3 +1,21 @@
+http://www.sciencealert.com/scientists-find-technique-helps-learn-new-skills-twice-as-fast
+
+
+https://stackoverflow.com/questions/2573135/python-progression-path-from-apprentice-to-guru
+https://sukhbinder.wordpress.com/2014/01/15/from-apprentice-to-guru-python-progression-path/
+https://news.ycombinator.com/item?id=1890494
+https://www.quora.com/How-do-I-become-an-expert-Python-programmer
+
+http://www.mypythonquiz.com/question.php
+http://www.sanfoundry.com/python-questions-answers-list-comprehension/
+https://www.analyticsvidhya.com/blog/2016/01/python-tutorial-list-comprehension-examples/#three
+http://www.geeksforgeeks.org/python-list-comprehension-and-slicing/
+
+https://lectures.quantecon.org/py/python_oop.html
+
+
+
+
 
 import pandas as pd
 df = pd.DataFrame(columns=["DTZ","duration(ms)"], 
