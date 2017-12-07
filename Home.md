@@ -5,6 +5,7 @@ http://python-textbok.readthedocs.io/en/1.0/Classes.html
 https://jeffknupp.com/blog/2014/06/18/improve-your-python-python-classes-and-object-oriented-programming/
 https://code.tutsplus.com/articles/python-from-scratch-object-oriented-programming--net-21476
 http://www.techbeamers.com/online-python-quiz-beginners-classes-objects/
+http://www.techbeamers.com/python-online-quiz-experienced/
 https://www.tutorialspoint.com/python/python_classes_objects.htm
 https://www.tutorialspoint.com/python/python_online_quiz.htm
 http://resume.mcalglobal.com/resume-builder/?p=679
@@ -13,6 +14,11 @@ https://www.quora.com/Where-can-I-find-basic-python-practice-problems
 http://www.techbeamers.com/online-python-quiz-beginners-classes-objects/
 https://www.johnny-lin.com/pyintro/ed01/free_pdfs/ch07.pdf
 http://www.practicepython.org/
+http://www.diveintopython3.net/special-method-names.html
+https://dbader.org/blog/python-dunder-methods
+http://www.informit.com/articles/article.aspx?p=453682&seqNum=6
+http://www.diveintopython.net/object_oriented_framework/special_class_methods.html
+
 
 
 
