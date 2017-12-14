@@ -1,3 +1,96 @@
+'''
+#input
+2
+R23C55
+BC23
+#output
+BC23
+R23C55
+'''
+import re
+
+n = int(raw_input())
+
+from collections import OrderedDict
+dct = OrderedDict(list)
+for i in range(n):
+    dct["var{}".format(i+1)].append(raw_input())
+print dct
+       
+    
+    
+    
+    
+class convert:
+    def __init__(self, input_str):
+        self.input_str = input_str
+        #print self.input_str
+    
+    def RCtoABS(self):
+        #self.x = re.split('(\d+)', input_str)[1]
+        #self.y = re.split('(\d+)', input_str)[3]   
+        print '123'    
+    
+    def ABStoRC(self):
+        self.x = re.split('(\d+)', self.input_str)[0]        
+        self.y = re.split('(\d+)', self.input_str)[1]
+        # A --> C1, Z --> C26, AA --> C27
+        # 1 --> R1, 100 --> R100
+        #print self.x, len(self.x)
+        #print self.y
+        sumcol = 0
+        for i in range(len(self.x)):
+            #print 'self.x[i] = ', self.x[i], (ord(self.x[i])-64)*(26**(len(self.x)-1-i))
+            sumcol += (ord(self.x[i])-64)*(26**(len(self.x)-1-i))
+
+        print 'R' + str(self.y) + 'C' + str(sumcol)
+        '''
+        A-Z --> 26^0+1 to 26^1
+        AA-ZZ --> 26^1+1 to 26^2
+        AAA-ZZZ --> 26^2+1 to 26^3
+        '''
+for cell in dct: 
+    print cell
+    
+    '''
+    a = convert(cell) # XFD 16384
+              
+    if re.split('(\d+)', a.input_str)[0] == 'R': # and re.split('(\d+)', a.input_str)[2] == 'C':
+        a.RCtoABS()
+    else:
+        a.ABStoRC()    
+    '''
+
+
+    
+'''
+print chr(65) # 90 = 'Z'
+print ord('AA') # 
+'''
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 https://iamtrask.github.io/2015/07/12/basic-python-network/
 https://iamtrask.github.io/2015/07/27/python-network-part2/
