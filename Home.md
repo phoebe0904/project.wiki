@@ -1,3 +1,40 @@
+concept:
+TF-IDF
+http://www.tfidf.com/
+
+
+
+example:
+http://blog.alejandronolla.com/2013/05/15/detecting-text-language-with-python-and-nltk/
+TF-IDF
+https://pythonprogramminglanguage.com/kmeans-text-clustering/
+https://github.com/brandomr/document_cluster
+word2vec
+https://machinelearningmastery.com/develop-word-embeddings-python-gensim/
+https://rare-technologies.com/word2vec-tutorial/
+LSI:
+https://williambert.online/2012/05/relatively-quick-and-easy-gensim-example-code/
+http://intelligentonlinetools.com/blog/2017/01/08/topic-extraction-from-blog-posts-with-lsi-and-lda-and-python/
+
+
+sample text:
+http://ellenjovin.com/blog/i-love-learning-fruits-and-vegetables-in-foreign-languages
+https://jakubmarian.com/names-of-fruits-and-vegetables-in-french-spanish-and-german-with-pictures/
+http://ielanguages.com/germanic_fruit.html
+http://dailyonefruit.com/fruit-names-in-english-french-german/
+http://ielanguages.com/frenchgerman2.html#fruitsvegetables
+http://ielanguages.com/frenchgerman1.html#colors
+
+
+
+
+
+
+
+
+
+
+
 import re
 '''
 n = int(raw_input())
