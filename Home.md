@@ -1,3 +1,13 @@
+http://nlpforhackers.io/tf-idf/
+https://www.linkedin.com/pulse/nlp-text-analytics-simplified-document-clustering-parsa-ghaffari
+https://towardsdatascience.com/automatic-topic-clustering-using-doc2vec-e1cea88449c
+https://www.analyticsvidhya.com/blog/2017/06/word-embeddings-count-word2veec/
+https://www.analyticsvidhya.com/blog/2017/01/ultimate-guide-to-understand-implement-natural-language-processing-codes-in-python/
+
+
+
+
+
 concept:
 TF-IDF
 http://www.tfidf.com/
