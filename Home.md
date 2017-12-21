@@ -1,3 +1,17 @@
+https://pythonprogramminglanguage.com/kmeans-text-clustering/
+https://github.com/harrywang/document_clustering
+http://textminingonline.com/getting-started-with-word2vec-and-glove-in-python
+http://textminingonline.com/getting-started-with-word2vec-and-glove
+https://streamhacker.com/2014/12/29/word2vec-nltk/
+https://www.linkedin.com/pulse/nlp-text-analytics-simplified-document-clustering-parsa-ghaffari
+https://www.linkedin.com/pulse/nlp-text-analytics-simplified-document-clustering-parsa-ghaffari
+https://dsr.cise.ufl.edu/wp-content/uploads/2013/09/icmla2012.pdf
+https://www.kdnuggets.com/2017/06/text-clustering-unstructured-data.html
+
+
+
+
+
 http://nlpforhackers.io/tf-idf/
 https://www.linkedin.com/pulse/nlp-text-analytics-simplified-document-clustering-parsa-ghaffari
 https://towardsdatascience.com/automatic-topic-clustering-using-doc2vec-e1cea88449c
