@@ -1,4 +1,3 @@
-
 https://www.analyticsvidhya.com/blog/2017/05/25-must-know-terms-concepts-for-beginners-in-deep-learning/
 
 https://www.analyticsvidhya.com/blog/2017/12/introduction-to-recurrent-neural-networks/
@@ -519,3 +518,15 @@ http://verbs.colorado.edu/~xuen/teaching/ling5200/ppts/pos-tagging1.pdf
 
 graph and/or sequence modeling and mining, node2vec, random walks
 
+
+
+
+
+
+
+
+https://www.repustate.com/banking-sentiment-analysis-and-text-analytics/
+https://www.linkedin.com/pulse/introducing-social-media-real-time-sentiment-analysis-debajani/
+https://www.softwareadvice.com/resources/free-twitter-sentiment-analysis-tools/
+https://www.researchgate.net/profile/Shalu_Chopra2/publication/271156535_Customers_Sentiment_on_Banks/links/57a3480f08ae2f2c24bec895/Customers-Sentiment-on-Banks.pdf
+https://www.wnyc.org/story/245036-sentiment-analysis-and-how-banks-use-social-media/
