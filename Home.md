@@ -1,3 +1,27 @@
+https://www.analyticsvidhya.com/blog/2018/01/online-learning-guide-text-classification-vowpal-wabbit-vw/
+https://www.analyticsvidhya.com/blog/2018/01/ibm-tommy-hilfiger-fit-using-ai-collaborate-reimagine-retail/
+https://www.analyticsvidhya.com/blog/2018/01/amazing-new-innovations-unveiled-ces-2018-las-vegas/
+http://www.wildml.com/deep-learning-glossary/
+https://code.tutsplus.com/tutorials/understand-how-much-memory-your-python-objects-use--cms-25609
+http://deeplearning.net/software/theano/tutorial/python-memory-management.html
+https://www.pluralsight.com/blog/tutorials/how-to-profile-memory-usage-in-python
+http://forum.step.esa.int/t/memory-usage-computed-bands-and-databuffers/3992
+https://en.wikipedia.org/wiki/Dynamic_array
+https://en.wikipedia.org/wiki/Linked_list
+http://www.evanjones.ca/memoryallocator/
+https://www.geeksforgeeks.org/linked-list-set-1-introduction/
+https://www.analyticsvidhya.com/blog/2017/11/information-retrieval-using-kdtree/
+http://www.cs.cmu.edu/~./hovy/papers/16HLT-hierarchical-attention-networks.pdf
+https://richliao.github.io/supervised/classification/2016/12/26/textclassifier-HATN/
+https://medium.com/@sharaf/a-paper-a-day-25-hierarchical-attention-networks-for-document-classification-dd76ba88f176
+https://en.wikipedia.org/wiki/Docker_(software)
+https://en.wikipedia.org/wiki/Dynamic_time_warping
+
+
+
+
+
+
 https://www.analyticsvidhya.com/blog/2017/05/25-must-know-terms-concepts-for-beginners-in-deep-learning/
 
 https://www.analyticsvidhya.com/blog/2017/12/introduction-to-recurrent-neural-networks/
