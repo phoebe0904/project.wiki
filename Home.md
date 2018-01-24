@@ -1,3 +1,15 @@
+https://marketingland.com/tag-management-care-95113
+https://www.analyticsmania.com/post/google-tag-manager-vs-google-analytics/
+https://stackoverflow.com/questions/23640645/what-is-the-difference-between-google-tag-manager-and-google-analytics
+https://help.aweber.com/hc/en-us/articles/218460137-What-is-the-difference-between-ad-tracking-and-a-tag-
+https://www.equimedia.co.uk/blog/the-difference-between-ga-and-gtm/
+ThreatMetrix
+
+
+
+
+
+
 https://www.analyticsvidhya.com/blog/2018/01/online-learning-guide-text-classification-vowpal-wabbit-vw/
 https://www.analyticsvidhya.com/blog/2018/01/ibm-tommy-hilfiger-fit-using-ai-collaborate-reimagine-retail/
 https://www.analyticsvidhya.com/blog/2018/01/amazing-new-innovations-unveiled-ces-2018-las-vegas/
