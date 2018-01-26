@@ -1,3 +1,16 @@
+Agenda
+Objective of Study
+Describe Data
+Methodology/Steps
+Data Preparation, Cleansing and Preprocessing
+Feature Selection 
+Model Fitting - Training with CV and Testing
+Model Evaluation
+Analysis of Results - by Feature Type
+
+
+
+
 https://marketingland.com/tag-management-care-95113
 https://www.analyticsmania.com/post/google-tag-manager-vs-google-analytics/
 https://stackoverflow.com/questions/23640645/what-is-the-difference-between-google-tag-manager-and-google-analytics
