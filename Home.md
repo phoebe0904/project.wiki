@@ -1,12 +1,42 @@
 Agenda
+
 Objective of Study
+- To analyze the clinical and financial data of patients hospitalized for a certain condition
+- Find insights about the drivers of cost of care
+
 Describe Data
+- 4 csv files:
+-- bi
+--
+--
+--
+- Some variable names and patient ids are anonymized
+
 Methodology/Steps
+
+
+
 Data Preparation, Cleansing and Preprocessing
-Feature Selection 
-Model Fitting - Training with CV and Testing
+Feature Selection & Model Fitting 
+- LASSO regression
+-- serve the purpose of feature selection with regularization
+- Training with CV and Testing
+
 Model Evaluation
+
 Analysis of Results - by Feature Type
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
