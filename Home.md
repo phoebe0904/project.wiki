@@ -1,31 +1,15 @@
-Agenda
+1. Lack of Data
+A. Remove rows with missing values -- if small amount
+B. Fill missing by mean, median, mode depending on context -- if it is missing by random
+e.g. taking average of other company with similar size, industry, initial fund, duration since established, etc. 
+C. Build another predictive model to predict the missing values -- if it is not missing by random
+D. Do not use the particular field if too high proportion of companies are not willing to disclose
+E. Use a model that can incorporate missing data - Like a random forest, or any tree-based method.
+F. Communicate with clients and make them understand that their information help both parties 
+- for to better assess the potential of success in fundraising
+- for client company to understand what factors affect their rate of success and which area they are lacking behind the market average/standard 
 
-Objective of Study
-- To analyze the clinical and financial data of patients hospitalized for a certain condition
-- Find insights about the drivers of cost of care
-
-Describe Data
-- 4 csv files:
--- bi
---
---
---
-- Some variable names and patient ids are anonymized
-
-Methodology/Steps
-
-
-
-Data Preparation, Cleansing and Preprocessing
-Feature Selection & Model Fitting 
-- LASSO regression
--- serve the purpose of feature selection with regularization
-- Training with CV and Testing
-
-Model Evaluation
-
-Analysis of Results - by Feature Type
-
+https://stackoverflow.com/questions/39386936/machine-learning-with-incomplete-data
 
 
 
