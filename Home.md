@@ -1,3 +1,22 @@
+NLP vs NLG
+
+1. ANN / CNN / RNN / LSTM
+2. NLP basics
+3. 1 + 2
+4. linux command
+5. test follow up
+6. tf-idf vs word2vec
+ 
+https://towardsdatascience.com/machine-learning-nlp-text-classification-using-scikit-learn-python-and-nltk-c52b92a7c73a
+http://nadbordrozd.github.io/blog/2016/05/20/text-classification-with-word2vec/
+
+
+
+
+
+
+
+
 https://www.kdnuggets.com/2018/01/beginners-guide-data-engineering-1.html
 
 http://cs224d.stanford.edu/syllabus.html
