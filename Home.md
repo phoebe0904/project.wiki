@@ -1,3 +1,20 @@
+https://www.analyticsvidhya.com/blog/2017/01/ultimate-guide-to-understand-implement-natural-language-processing-codes-in-python/
+https://stackoverflow.com/questions/46959801/understanding-the-matrix-output-of-tfidfvectorizer-in-sklearn
+https://adeshpande3.github.io/adeshpande3.github.io/A-Beginner%27s-Guide-To-Understanding-Convolutional-Neural-Networks/
+https://medium.com/technologymadeeasy/the-best-explanation-of-convolutional-neural-networks-on-the-internet-fbb8b1ad5df8
+https://www.analyticsvidhya.com/blog/2017/12/introduction-to-recurrent-neural-networks/
+http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/
+https://deeplearning4j.org/lstm.html
+https://www.analyticsvidhya.com/blog/2017/12/fundamentals-of-deep-learning-introduction-to-lstm/
+https://cambridgespark.com/content
+https://www.analyticsvidhya.com/blog/2017/09/naive-bayes-explained/
+
+
+
+
+
+
+
 NLP vs NLG
 
 1. ANN / CNN / RNN / LSTM
