@@ -1,4 +1,32 @@
 
+https://medium.com/technologymadeeasy/the-best-explanation-of-convolutional-neural-networks-on-the-internet-fbb8b1ad5df8
+http://adventuresinmachinelearning.com/keras-tutorial-cnn-11-lines/
+https://xrds.acm.org/blog/2016/06/convolutional-neural-networks-cnns-illustrated-explanation/
+https://cambridgespark.com/content/tutorials/convolutional-neural-networks-with-keras/index.html
+https://elitedatascience.com/keras-tutorial-deep-learning-in-python
+https://hackernoon.com/deep-learning-cnns-in-tensorflow-with-gpus-cba6efe0acc2
+http://www.wildml.com/2015/12/implementing-a-cnn-for-text-classification-in-tensorflow/
+https://www.analyticsvidhya.com/blog/2017/10/fundamentals-deep-learning-activation-functions-when-to-use-them/
+https://towardsdatascience.com/exploring-activation-functions-for-neural-networks-73498da59b02
+https://medium.com/the-theory-of-everything/understanding-activation-functions-in-neural-networks-9491262884e0
+https://elitedatascience.com/keras-tutorial-deep-learning-in-python
+http://www.win-vector.com/blog/2011/10/kernel-methods-and-support-vector-machines-de-mystified/
+https://medium.com/applied-data-science/how-to-build-your-own-alphazero-ai-using-python-and-keras-7f664945c188
+http://www.wildml.com/deep-learning-glossary/
+https://deeplearning4j.org/glossary
+http://deeplearning.lipingyang.org/deep-learning-glossary/
+https://www.kdnuggets.com/2016/10/deep-learning-key-terms-explained.html
+https://medium.com/deeper-learning/a-glossary-of-deep-learning-9cb6292e087e
+https://www.wired.com/beyond-the-beyond/2018/01/web-semantics-deep-learning-glossary/
+https://www.commonlounge.com/discussion/a5e55e55d7384433824ca7504b24eb4e
+https://www.commonlounge.com/discussion/c9975025c9ff473c8f9ed2c4b1c3ea6a
+
+
+
+
+
+
+
 
 https://stackoverflow.com/questions/2480650/role-of-bias-in-neural-networks
 
